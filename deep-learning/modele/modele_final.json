@@ -1,0 +1,5 @@
+{
+ "reseau": "ConvNeXt-Tiny",
+ "taille": 384,
+ "seuil": 0.322
+}

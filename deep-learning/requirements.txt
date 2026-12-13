@@ -1,0 +1,12 @@
+# Python 3.12. Versions utilisées pour entraîner le modèle et faire tourner le démonstrateur.
+# Sur une machine avec carte NVIDIA, installer tensorflow[and-cuda]==2.21.0 à la place de tensorflow.
+tensorflow==2.21.0
+keras==3.15.1
+numpy==2.5.4
+pillow==13.0.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+# Démonstrateur
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34

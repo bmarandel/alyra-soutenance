@@ -4,3 +4,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .vscode/
+
+# Modèle extrait de l'archive 7z et journal du démonstrateur
+deep-learning/modele/modele_final.keras
+deep-learning/demonstrateur/journal/
