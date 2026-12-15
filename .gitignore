@@ -8,3 +8,8 @@ __pycache__/
 # Modèle extrait de l'archive 7z et journal du démonstrateur
 deep-learning/modele/modele_final.keras
 deep-learning/demonstrateur/journal/
+
+# Jeux de données et modèle : non versionnés
+deep-learning/donnees/
+deep-learning/modele/modele_final.7z.*
+machine-learning/*.csv
